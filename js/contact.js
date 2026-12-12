@@ -1,0 +1,1 @@
+document.getElementById('contact-form')?.addEventListener('submit',event=>{event.preventDefault();document.getElementById('contact-success').classList.remove('hide');event.target.reset();showToast('Your demo message is ready')});
